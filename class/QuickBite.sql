@@ -113,6 +113,8 @@ VALUES
 (1029, 101, 201, '2026-07-25', 1450.00, 'UPI', 'Delivered'),
 (1030, 105, 205, '2026-07-26', 610.00, 'Cash', 'Delivered');
 
+show tables;
+
 # 6. Customer Analysis
 # Practice Questions
 # Q1. Display all customer details.
