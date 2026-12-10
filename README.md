@@ -81,7 +81,7 @@ To understand the fundamentals of SQL and learn how to create and manage relatio
 Before storing and analyzing information, a database environment must be created and organized. SQL provides commands to create databases, define tables, and retrieve stored information.
 
 This exercise focuses on understanding the basic database creation and management workflow.
-
+ 
 **Technologies Used**
 
 - MySQL
