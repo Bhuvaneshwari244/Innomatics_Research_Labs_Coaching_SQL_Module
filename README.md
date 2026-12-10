@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong>Domain:</strong> SQL Programming and Database Management
+  <strong>Domain:</strong> SQL Programming and Database Management 
   <br/>
   <strong>Database Management System:</strong> MySQL
   <br/>
