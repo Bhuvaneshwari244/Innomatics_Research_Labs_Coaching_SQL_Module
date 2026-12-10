@@ -1,6 +1,6 @@
 # Innomatics Research Labs – Coaching SQL Module
 
-<p align="center">
+<p align="center"> 
   <img src="https://img.shields.io/badge/SQL-Database%20Programming-4479A1?logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-Database%20Management-4479A1?logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Database%20Design-Relational%20Databases-blue" />
