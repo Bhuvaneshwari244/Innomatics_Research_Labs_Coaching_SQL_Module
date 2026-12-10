@@ -46,7 +46,7 @@ This repository contains my SQL learning materials, database practice exercises,
 The main objective of this repository is to develop practical database management and SQL querying skills by learning how to create databases, design tables, retrieve records, manipulate data, and work with relational database concepts.
 
 It includes SQL practice scripts, a Retail Sales & Inventory Management case study, hotel-related resources, project materials, and supporting documentation.
-
+ 
 ## 2. Project Objectives
 
 - Understand relational database concepts.
