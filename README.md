@@ -67,7 +67,7 @@ It includes SQL practice scripts, a Retail Sales & Inventory Management case stu
 ## 3. Individual Projects and Learning Modules
 
 ### Project 1: SQL Fundamentals and Database Creation
-
+ 
 <badge color="success">Verified SQL Practice</badge>
 
 **Reference File:** `practie.sql`
