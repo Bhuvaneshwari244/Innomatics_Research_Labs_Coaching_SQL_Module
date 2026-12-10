@@ -13,7 +13,7 @@
   <strong>Domain:</strong> SQL Programming and Database Management 
   <br/>
   <strong>Database Management System:</strong> MySQL
-  <br/>
+  <br/> 
   <strong>Query Language:</strong> Structured Query Language (SQL)
   <br/>
   <strong>Database Concepts:</strong> Database Creation, Tables, Columns, Data Types
